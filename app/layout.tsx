@@ -6,10 +6,13 @@ import './globals.css'
 const geist = Geist({ subsets: ['latin'], variable: '--font-geist' })
 const geistMono = Geist_Mono({ subsets: ['latin'], variable: '--font-geist-mono' })
 const cormorant = Cormorant_Garamond({ subsets: ['latin'], variable: '--font-cormorant', weight: ['400', '500'] })
+const deploymentHost = process.env.VERCEL_PROJECT_PRODUCTION_URL ?? process.env.VERCEL_URL
+const metadataBase = deploymentHost ? new URL(`https://${deploymentHost}`) : new URL('http://localhost:3000')
 
 export const metadata: Metadata = {
+  metadataBase,
   title: 'Aankhon Mein Qayanat (Winter Version) — Aerjun Mahanore',
-  description: 'A song for the quiet hours. Listen to Aankhon Mein Qayanat (Winter Version), the new release from Indian singer-songwriter Aerjun Mahanore.',
+  description: 'Explore Aankhon Mein Qayanat in its original and Winter Version, with lyrics and liner notes, 30-second audio previews, Aerjun Mahanore’s EPK, discography, and booking details.',
   openGraph: {
     title: 'Aankhon Mein Qayanat (Winter Version) — Aerjun Mahanore',
     description: 'A song for the quiet hours. Out now.',
@@ -36,8 +39,10 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
   colorScheme: 'dark',
-  themeColor: '#060911',
+  themeColor: '#05070c',
 }
 
 export default function RootLayout({
