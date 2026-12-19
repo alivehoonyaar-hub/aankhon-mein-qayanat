@@ -32,12 +32,32 @@ function Paragraphs({ text, className }: { text: string; className?: string }) {
 }
 
 export function StorySection({ campaign }: { campaign: CampaignData }) {
+  const storyParagraphs = campaign.storyIntro
+    .split(/\n\s*\n/)
+    .filter(Boolean)
+
   return (
     <section className="story-section" id="story" aria-labelledby="story-title" data-reveal>
-      <p className="eyebrow">LINER NOTE</p>
+      <p className="eyebrow">A NOTE FROM AERJUN</p>
       <div className="story-layout">
-        <h2 id="story-title">A Song in Two Seasons</h2>
-        <Paragraphs text={campaign.storyIntro} className="story-copy story-paragraphs" />
+        <h2 id="story-title">It started at 2 a.m.</h2>
+        <div className="story-copy story-paragraphs">
+          {storyParagraphs.map((paragraph, index) => {
+            const lines = paragraph.replaceAll('\\n', '\n').split('\n')
+            const isLyric = lines.length > 1
+
+            return (
+              <p className={isLyric ? 'story-lyric' : undefined} key={`${index}-${paragraph}`}>
+                {lines.map((line, lineIndex) => (
+                  <span key={`${lineIndex}-${line}`}>
+                    {line}
+                    {lineIndex < lines.length - 1 && <br />}
+                  </span>
+                ))}
+              </p>
+            )
+          })}
+        </div>
       </div>
     </section>
   )

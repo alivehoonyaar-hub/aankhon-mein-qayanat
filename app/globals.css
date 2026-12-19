@@ -85,7 +85,10 @@ button { font: inherit; }
 .story-section { padding-top: 24px; }
 .story-layout { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 12px; }
 .story-layout h2 { max-width: 510px; margin: 0; font-family: var(--font-serif), Georgia, serif; font-size: clamp(37px, 8vw, 56px); font-weight: 400; letter-spacing: -.025em; line-height: 1.03; text-wrap: balance; }
-.story-copy { max-width: 54ch; margin: 0; color: #c0cad3; font-family: var(--font-serif), Georgia, serif; font-size: 21px; font-style: italic; line-height: 1.5; }
+.story-copy { max-width: 58ch; margin: 0; color: #c0cad3; font-family: var(--font-sans), Arial, sans-serif; font-size: 14px; line-height: 1.8; }
+.story-copy p { margin: 0; }
+.story-paragraphs p + p { margin-top: 16px; }
+.story-copy .story-lyric { color: var(--paper); font-family: var(--font-serif), Georgia, serif; font-size: 20px; font-style: italic; line-height: 1.7; }
 .credits-section { border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 18px 0; text-align: center; }
 .credits-line { max-width: 620px; margin: 0 auto; color: #b7c2cc; font-family: var(--font-serif), Georgia, serif; font-size: 20px; line-height: 1.45; }
 .credits-line strong { color: var(--paper); font-weight: 500; }
