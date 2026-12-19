@@ -65,7 +65,7 @@ export default function Page() {
       <section id="listen" className="content-section mx-auto max-w-3xl px-5 pb-24 sm:px-8">
         <div className="section-heading"><span className="section-index">01 / STREAM</span><h2>Let it find you.</h2><p>Listen wherever the moment takes you.</p></div>
         <div className="stream-list">
-          {winterLinks.map((link, index) => <ExternalLink key={link.name} href={link.href} className={`stream-button stream-${link.mark}`}><span className="platform-mark">{link.mark === 'spotify' ? <Music2 size={19} fill="currentColor" /> : link.mark === 'apple' ? <span className="apple-mark">♪</span> : <Youtube size={20} fill="currentColor" />}</span><span className="stream-button-label">Listen on <strong>{link.name}</strong></span><ArrowUpRight size={18} className="stream-arrow" /><span className="stream-number">0{index + 1}</span></ExternalLink>)}
+          {winterLinks.map((link, index) => <ExternalLink key={link.name} href={link.href} className={`stream-button stream-${link.mark}`}><span className="platform-mark">{link.mark === 'spotify' ? <Music2 size={19} fill="currentColor" /> : link.mark === 'apple' ? <span className="apple-mark">♪</span> : <Play size={18} fill="currentColor" />}</span><span className="stream-button-label">Listen on <strong>{link.name}</strong></span><ArrowUpRight size={18} className="stream-arrow" /><span className="stream-number">0{index + 1}</span></ExternalLink>)}
         </div>
         <div className="listen-note"><span className="note-line" /> Best heard with the lights low.</div>
       </section>
