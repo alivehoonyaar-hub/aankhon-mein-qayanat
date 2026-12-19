@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Aankhon Mein Qayanat (Winter Version) — Aerjun Mahanore',
     description: 'A song for the quiet hours. Out now.',
-    images: ['/winter-cover.png'],
+    images: ['/aankhon-mein-qayanat-cover.webp'],
   },
   generator: 'v0.app',
   icons: {
