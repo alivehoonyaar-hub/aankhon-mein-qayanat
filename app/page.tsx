@@ -65,15 +65,27 @@ export default function Page() {
       <section id="listen" className="content-section mx-auto max-w-3xl px-5 pb-24 sm:px-8">
         <div className="section-heading"><span className="section-index">01 / STREAM</span><h2>Let it find you.</h2><p>Listen wherever the moment takes you.</p></div>
         <div className="stream-list">
-          {winterLinks.map((link, index) => <ExternalLink key={link.name} href={link.href} className={`stream-button stream-${link.mark}`}><span className="platform-mark">{link.mark === 'spotify' ? <Music2 size={19} fill="currentColor" /> : link.mark === 'apple' ? <span className="apple-mark">♪</span> : <Youtube size={20} fill="currentColor" />}</span><span className="stream-button-label">Listen on <strong>{link.name}</strong></span><ArrowUpRight size={18} className="stream-arrow" /><span className="stream-number">0{index + 1}</span></ExternalLink>)}
+          {winterLinks.map((link, index) => <ExternalLink key={link.name} href={link.href} className={`stream-button stream-${link.mark}`}><span className="platform-mark">{link.mark === 'spotify' ? <Music2 size={19} fill="currentColor" /> : link.mark === 'apple' ? <span className="apple-mark">♪</span> : <Play size={20} fill="currentColor" />}</span><span className="stream-button-label">Listen on <strong>{link.name}</strong></span><ArrowUpRight size={18} className="stream-arrow" /><span className="stream-number">0{index + 1}</span></ExternalLink>)}
         </div>
         <div className="listen-note"><span className="note-line" /> Best heard with the lights low.</div>
       </section>
 
-      <section className="story-section">
+      <section className="story-section" aria-labelledby="song-story-heading">
         <div className="content-section mx-auto max-w-5xl px-5 py-20 sm:px-8 sm:py-28">
-          <div className="section-heading"><span className="section-index">02 / THE STORY</span><h2>Why the<br /><em>Winter Version?</em></h2></div>
-          <div className="story-copy"><span className="story-quote">“</span><p>Some songs ask to be heard differently when the world gets quieter. This version returns to the heart of the song—closer, softer, and wrapped in the feeling of a winter evening.</p><p className="editable-tag"><span className="edit-spark" /> [Editable Story Placeholder]</p><p className="story-caption">A note from Aerjun about the song, the season, and what changed in this version.</p></div>
+          <div className="section-heading"><span className="section-index">02 / THE STORY</span><h2 id="song-story-heading">The Story Behind<br /><em>Aankhon Mein Qayanat</em></h2><p className="story-dateline">WRITTEN AT 2 AM <span>•</span> DECEMBER 2025</p></div>
+          <div className="story-copy">
+            <p>It was 2 AM on a random Tuesday night in December 2025. A lot of things were going in my mind and I was playing all sorts of random chords and patterns on my guitar and there was this feeling of extreme admiration for someone's eyes that I wasn't quite able to understand myself. So I just kept imagining stuff and letting myself delve into this beautiful world of imagination and then suddenly out of nowhere, these lines came to me:</p>
+            <blockquote className="lyric-callout"><span>Jharokhe pe hum dono khade,<br />Chaand ko tum dekhti ho.<br />Aankhon mein tumhaari par,<br />Chaand se bhi zyaada chamak.</span></blockquote>
+            <p>Two people, standing by a jharokha, looking at the moon. Except one of them was looking at something far more beautiful, her eyes. As I kept imagining this moment, I found myself wishing it would never end. I didn't want this night to pass. I didn't want anything to change. And that's where the chorus comes from:</p>
+            <blockquote className="lyric-callout"><span>Raina kabhi yeh beetein na,<br />Kal main zinda rahu, mujhe yeh pata na.</span></blockquote>
+            <p>There's a weird conflict going on here in the chorus where I'm wishing this night should never end because I'm looking into her eyes and I’m seeing the whole universe in it and it’s the most beautiful thing ever and I don't want to see anything except her eyes.....but.....there's also realisation that this night isn't going to stay forever so the lines come:</p>
+            <blockquote className="lyric-callout"><span>Qayanat aankhon mein dekhi hai,<br />Toh kal main zinda bhi na rahu mujhe parwaah naa.</span></blockquote>
+            <p>The rest of the song was me trying to describe those eyes. How rare they seemed, how impossible they felt to find. Almost as if even praying for eyes like those wouldn't be enough to get them.</p>
+            <blockquote className="lyric-callout"><span>Kalmein padhe bhi toh yeh,<br />Aankhein kise bhi na milein.<br />Tasveer hai Khuda ki yeh,<br />Chaahkar kise bhi na milein.</span></blockquote>
+            <p>And somehow, in this little world I had created, those eyes could give someone all the happiness in the world, without asking for anything in return.</p>
+            <blockquote className="lyric-callout"><span>Pal bhar mein, saari yeh,<br />Duniya ki khushiyan de.</span></blockquote>
+            <p>For me Aankhon Mein Qayanat is this feeling I couldn't quite understand, a world I imagined at 2 AM, and a song that wrote itself.</p>
+          </div>
         </div>
       </section>
 
@@ -89,7 +101,7 @@ export default function Page() {
       </section>
 
       <section className="content-section mx-auto max-w-5xl px-5 py-20 sm:px-8 sm:py-28">
-        <div className="artist-layout"><div className="artist-photo"><div className="artist-photo-inner"><span className="artist-monogram">AM</span><span className="photo-caption">BEED, MAHARASHTRA</span></div><span className="photo-index">PORTRAIT / 01</span></div><div className="artist-bio"><span className="section-index">04 / THE ARTIST</span><h2>A voice rooted<br />in <em>feeling.</em></h2><p>Aerjun Mahanore is a vocalist, songwriter, composer, and producer from Beed, Maharashtra, with over 8 years of musical experience. Trained in Hindustani classical vocals (Kirana Gharana gayaki), he blends traditional emotional depth with contemporary pop songwriting. A 2022 Clef Music Award winner, Aerjun crafts music driven first and foremost by raw emotion.</p><ExternalLink href="https://www.youtube.com/@aerjunmahanoremusic" className="text-link">Meet Aerjun <ArrowUpRight size={15} /></ExternalLink></div></div>
+        <div className="artist-layout"><div className="artist-photo"><div className="artist-photo-inner"><span className="artist-monogram">AM</span><span className="photo-caption">BEED, MAHARASHTRA</span></div><span className="photo-index">PORTRAIT / 01</span></div><div className="artist-bio"><span className="section-index">04 / THE ARTIST</span><h2>A voice rooted<br />in <em>feeling.</em></h2><p>Aerjun Mahanore is a 19-year-old vocalist, songwriter, composer, and independent producer from Beed, Maharashtra. Singing since the age of six and trained in Hindustani classical music (Kirana Gharana gayaki), he blends traditional vocal depth with atmospheric modern indie-pop. A 2022 Clef Music Award winner with over eight years of musical craft, Aerjun writes, composes, produces, and mixes his records solo—driven first and foremost by raw emotion.</p><ExternalLink href="https://www.youtube.com/@aerjunmahanoremusic" className="text-link">Meet Aerjun <ArrowUpRight size={15} /></ExternalLink></div></div>
         <div className="video-block"><div className="video-heading"><span className="section-index">A LITTLE INTRODUCTION</span><span className="video-runtime">FROM AERJUN</span></div><div className="video-frame"><iframe src="https://www.youtube.com/embed/-GifbxcawfA" title="An introduction to Aerjun Mahanore" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen loading="lazy" /></div></div>
       </section>
 
